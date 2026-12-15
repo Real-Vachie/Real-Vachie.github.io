@@ -127,7 +127,8 @@
 
   /* S&S clip row */
   .sns-clips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: var(--line); }
-  .sns-clips video { display: block; width: 100%; aspect-ratio: 9 / 13; object-fit: cover; object-position: center 100%; background: #2a2030; }
+  .sns-clips video { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #2a2030; }
+  @media (min-width: 700px) { .sns-clips { grid-template-columns: repeat(3, 230px); justify-content: center; gap: 14px; background: none; padding: 14px 0 0; } .sns-clips video { border-radius: 10px; } }
 
   /* weather over the Moonphase shots */
   .moon .wx { position: relative; width: 30%; max-width: 150px; }
@@ -180,7 +181,7 @@
 
     <article class="reveal project">
       <img class="sns-hero" src="/soot-and-summer/media/room.webp" alt="Summer, Soot and friends in hats on a rug">
-      <div class="sns-clips"><video src="https://soot-and-summer.com/media/clips/sunbeam.mp4" poster="https://soot-and-summer.com/media/clips/sunbeam.jpg?v=2" muted loop playsinline preload="none" aria-label="Summer and Soot napping in a sunbeam"></video><video src="https://soot-and-summer.com/media/clips/wave-chase.mp4" poster="https://soot-and-summer.com/media/clips/wave-chase.jpg?v=2" muted loop playsinline preload="none" aria-label="Soot and Summer at the beach"></video><video src="https://soot-and-summer.com/media/clips/rainy-day.mp4" poster="https://soot-and-summer.com/media/clips/rainy-day.jpg?v=2" muted loop playsinline preload="none" aria-label="Summer and Soot under a blanket on a rainy day"></video></div>
+      <div class="sns-clips"><video src="https://soot-and-summer.com/media/clips/moment-dress.mp4" poster="https://soot-and-summer.com/media/clips/moment-dress.jpg?v=2" muted loop playsinline preload="none" aria-label="Soot &amp; Summer: picking a hat for each pet in the app"></video><video src="https://soot-and-summer.com/media/clips/moment-game.mp4" poster="https://soot-and-summer.com/media/clips/moment-game.jpg?v=2" muted loop playsinline preload="none" aria-label="Soot &amp; Summer: the cats step aside when a game opens"></video><video src="https://soot-and-summer.com/media/clips/moment-wx.mp4" poster="https://soot-and-summer.com/media/clips/moment-wx.jpg?v=2" muted loop playsinline preload="none" aria-label="Soot &amp; Summer: the cats in rain hats from the forecast"></video></div>
       <div class="body">
         <h3><img src="/soot-and-summer/media/app-icon.png" alt="">Soot &amp; Summer</h3>
         <ul class="tags"><li>Android</li><li>Free on Google Play</li></ul>
